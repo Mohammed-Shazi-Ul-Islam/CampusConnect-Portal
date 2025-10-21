@@ -1,0 +1,84 @@
+[data-testid="stSidebar"] {
+  background-color: #003366;
+  color: white !important;
+  padding-top: 10px;
+  width: 270px;
+}
+
+.sidebar-title {
+  color: white;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.stButton > button {
+  width: 100%;
+  text-align: left;
+  padding: 10px 20px;
+  color: white;
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.stButton > button:hover {
+  background-color: #004b8d;
+  color: white;
+}
+
+.menu-item-active {
+  background-color: #005eb8 !important;
+  color: white !important;
+  border: none;
+  border-radius: 5px;
+}
+
+.page-title {
+  color: #002147;
+  font-weight: 600;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+hr {
+  border: 1px solid #014aad;
+}
+
+
+/* ===== LOGIN PAGE STYLING ===== */
+/* Half blue background */
+.login-background {
+    background: linear-gradient(to bottom, #003366 50%, white 50%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Login container */
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Center the radio buttons */
+.login-radio {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+/* Login button styling */
+.login-button {
+    width: 100%;
+    background-color: #003366 !important;
+    color: white !important;
+    border: none !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 5px !important;
+}
